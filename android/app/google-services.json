@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500655905081",
+    "project_id": "tugassakhir-a499e",
+    "storage_bucket": "tugassakhir-a499e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500655905081:android:b9f357b1e89dc58a1870e8",
+        "android_client_info": {
+          "package_name": "com.cinestack.cinestack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAytYJAXllGt9-xIw2yPy9J3oJJwKgmzgQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
